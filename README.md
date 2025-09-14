@@ -125,9 +125,4 @@ pip install -r requirements.txt
 This project is licensed under the **MIT License**.
 Feel free to use, modify, and share 🚀
 
-```
 
-👉 This is the **full README**, including **all steps (1–7)** and extra sections (workflow, dependencies, notes, license).  
-
-Do you want me to also make a **short “Quick Start” section at the top** (1 command that runs everything for new users) so they don’t need to scroll through all steps?
-```
