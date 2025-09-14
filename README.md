@@ -10,10 +10,10 @@ It captures raw input, extracts features, trains a machine learning model, and p
 
 ### 1. Clone the repository
 
-
+```
 git clone https://github.com/your-username/mental-fatigue-detection.git
 cd mental-fatigue-detection
-
+```
 
 ### 2. Create and activate virtual environment
 
