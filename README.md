@@ -1,9 +1,4 @@
-Got it ✅ — the snippet you pasted cuts off after **step 1 (Clone the repository)**.
-Let me give you the **entire README.md code** from start to finish (all steps included).
 
-Here’s the **full code** you can copy into your repo:
-
-````markdown
 # 🧠 Mental Fatigue Detection
 
 A Python-based pipeline that detects **mental fatigue** using **typing patterns** and **mouse movement logs**.  
@@ -15,12 +10,10 @@ It captures raw input, extracts features, trains a machine learning model, and p
 
 ### 1. Clone the repository
 
-```bash
+
 git clone https://github.com/your-username/mental-fatigue-detection.git
 cd mental-fatigue-detection
-````
 
----
 
 ### 2. Create and activate virtual environment
 
