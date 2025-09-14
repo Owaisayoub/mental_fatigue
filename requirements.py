@@ -1,0 +1,5 @@
+pynput==1.7.6
+pandas==2.1.2
+numpy==1.26.4
+scikit-learn==1.3.2
+joblib==1.3.2
